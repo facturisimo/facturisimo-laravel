@@ -1,0 +1,6 @@
+{
+    "to": ["contabilitate@example.com"],
+    "cc": ["office@example.com"],
+    "message": "Bună ziua,\n\nVă trimitem atașat factura pentru abonamentul dvs.\n\nMulțumim!",
+    "locale": "ro"
+}

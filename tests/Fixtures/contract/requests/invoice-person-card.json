@@ -1,0 +1,22 @@
+{
+    "issue_date": "2026-12-04",
+    "currency": "RON",
+    "payment_method": "card",
+    "payment_reference": "NTP-3H8D2M5Z",
+    "customer": {
+        "type": "person",
+        "name": "Ion Popescu",
+        "country_code": "RO",
+        "county": "Municipiul București",
+        "city": "Sectorul 3",
+        "street": "Bd. Unirii nr. 45, bl. E3, ap. 7",
+        "phone": "0744123456"
+    },
+    "lines": [
+        {"code": "AB-1", "name": "Abonament Start - 1 lună", "unit_code": "H87", "quantity": "1", "unit_price": "49.00"},
+        {"name": "Transaction Fee", "unit_code": "H87", "quantity": "1", "unit_price": "0.98"}
+    ],
+    "external_user_id": "5110",
+    "external_reference": "2044",
+    "expected_total": "49.98"
+}

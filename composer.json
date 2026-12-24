@@ -1,0 +1,46 @@
+{
+    "name": "facturisimo/facturisimo-laravel",
+    "description": "Integrarea oficială Facturisimo pentru Laravel: clientul API în container, webhooks ca evenimente Laravel, Http::fake() în teste.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": ["facturisimo", "laravel", "facturare", "efactura", "anaf", "invoicing", "romania"],
+    "homepage": "https://www.facturisimo.ro",
+    "support": {
+        "docs": "https://www.facturisimo.ro/docs/api/guide"
+    },
+    "require": {
+        "php": "^8.3",
+        "facturisimo/facturisimo-php": "^0.1",
+        "guzzlehttp/guzzle": "^7.8.2 || ^8.0",
+        "laravel/framework": "^13.0",
+        "psr/http-client": "^1.0",
+        "psr/http-message": "^1.1 || ^2.0"
+    },
+    "require-dev": {
+        "larastan/larastan": "^3.9",
+        "laravel/pint": "^1.18",
+        "orchestra/testbench": "^11.0",
+        "phpunit/phpunit": "^12.5.8 || ^13.0"
+    },
+    "autoload": {
+        "psr-4": { "Facturisimo\\Laravel\\": "src/" }
+    },
+    "autoload-dev": {
+        "psr-4": { "Facturisimo\\Laravel\\Tests\\": "tests/" }
+    },
+    "extra": {
+        "laravel": {
+            "providers": ["Facturisimo\\Laravel\\FacturisimoServiceProvider"]
+        }
+    },
+    "scripts": {
+        "lint": "pint --test",
+        "fix": "pint",
+        "analyse": "phpstan analyse",
+        "test": "phpunit",
+        "check": ["@lint", "@analyse", "@test"]
+    },
+    "config": {
+        "sort-packages": true
+    }
+}

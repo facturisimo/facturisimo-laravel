@@ -1,0 +1,104 @@
+{
+    "data": {
+        "id": "0193f2a0-5c1e-7b3d-8a42-000000000004",
+        "full_number": "ACO-0003",
+        "series_code": "ACO",
+        "number": 3,
+        "type": "storno",
+        "original_invoice_id": "0193f2a0-5c1e-7b3d-8a42-000000000001",
+        "issue_date": "2026-12-04",
+        "due_date": null,
+        "currency": "RON",
+        "exchange_rate": null,
+        "exchange_rate_date": null,
+        "payment_method": "bank_transfer",
+        "language": "ro",
+        "notes": "Stornare totală: comanda a fost anulată.",
+        "subtotal": "-1413.00",
+        "vat_total": "0.00",
+        "total": "-1413.00",
+        "efactura_status": "pending",
+        "efactura_required": null,
+        "efactura_reason": "customer_in_romania",
+        "efactura_send_delay": 1,
+        "efactura_send_after": "2026-12-05T10:15:00+02:00",
+        "payment_status": "not_applicable",
+        "paid_at": null,
+        "payments": [],
+        "downloads": {
+            "issuer_downloaded_at": null,
+            "customer_downloaded_at": null
+        },
+        "external_user_id": "4821",
+        "external_reference": null,
+        "customer": {
+            "type": "company",
+            "name": "Ateliere Prahova SRL",
+            "tax_id": "12345674",
+            "vat_number": null,
+            "trade_register_number": "J29/1234/2015",
+            "country_code": "RO",
+            "county": "Prahova",
+            "county_code": "RO-PH",
+            "city": "Ploiești",
+            "street": "Str. Gheorghe Doja nr. 10, bl. 3, ap. 12",
+            "postal_code": "100066",
+            "email": "contabilitate@example.com",
+            "phone": "0722000111"
+        },
+        "lines": [
+            {
+                "id": "0193f2a0-5c1e-7b3d-8a42-000000000006",
+                "position": 1,
+                "code": "AB-12",
+                "name": "Abonament Pro - 12 luni",
+                "description": null,
+                "unit_code": "H87",
+                "quantity": "-1.0000",
+                "unit_price": "1188.0000",
+                "line_net": "-1188.00",
+                "vat_category": "O",
+                "vat_rate": "0.00",
+                "vat_exemption_code": "VATEX-EU-O",
+                "vat_exemption_reason": "Neplătitor de TVA",
+                "vat_amount": "0.00",
+                "line_total": "-1188.00"
+            },
+            {
+                "id": "0193f2a0-5c1e-7b3d-8a42-000000000007",
+                "position": 2,
+                "code": "SRV-CUST",
+                "name": "Serviciu personalizat: import contracte",
+                "description": "Import din fișierele existente",
+                "unit_code": "HUR",
+                "quantity": "-1.5000",
+                "unit_price": "150.0000",
+                "line_net": "-225.00",
+                "vat_category": "O",
+                "vat_rate": "0.00",
+                "vat_exemption_code": "VATEX-EU-O",
+                "vat_exemption_reason": "Neplătitor de TVA",
+                "vat_amount": "0.00",
+                "line_total": "-225.00"
+            }
+        ],
+        "vat_breakdown": [
+            {
+                "vat_category": "O",
+                "vat_rate": "0.00",
+                "taxable_amount": "-1413.00",
+                "vat_amount": "0.00",
+                "vat_exemption_code": "VATEX-EU-O",
+                "vat_exemption_reason": "Neplătitor de TVA"
+            }
+        ],
+        "links": {
+            "self": "https://www.facturisimo.ro/api/v1/invoices/0193f2a0-5c1e-7b3d-8a42-000000000004",
+            "pdf": "https://www.facturisimo.ro/api/v1/invoices/0193f2a0-5c1e-7b3d-8a42-000000000004/pdf"
+        },
+        "issued_at": "2026-12-04T10:15:00+02:00",
+        "created_at": "2026-12-04T10:15:00+02:00",
+        "updated_at": "2026-12-04T10:15:00+02:00"
+    },
+    "warnings": []
+}

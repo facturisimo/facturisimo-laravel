@@ -1,0 +1,18 @@
+{
+    "issue_date": "2026-12-04",
+    "currency": "RON",
+    "customer": {
+        "type": "company",
+        "name": "Ateliere Prahova SRL",
+        "tax_id": "12345674",
+        "country_code": "RO",
+        "county": "RO-PH",
+        "city": "Ploiești",
+        "street": "Str. Gheorghe Doja nr. 10"
+    },
+    "lines": [
+        {"name": "Abonament Pro - 1 lună", "unit_code": "H87", "quantity": "1", "unit_price": "100.00", "vat_rate_id": 1},
+        {"name": "Reducere fidelitate 10%", "unit_code": "H87", "quantity": "-1", "unit_price": "10.00", "vat_rate_id": 1}
+    ],
+    "expected_total": "108.90"
+}

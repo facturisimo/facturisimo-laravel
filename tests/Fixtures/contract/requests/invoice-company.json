@@ -1,0 +1,29 @@
+{
+    "series_code": "ACO",
+    "issue_date": "2026-12-04",
+    "due_date": "2026-12-18",
+    "currency": "RON",
+    "payment_method": "bank_transfer",
+    "customer": {
+        "type": "company",
+        "name": "Ateliere Prahova SRL",
+        "tax_id": "RO12345674",
+        "trade_register_number": "J29/1234/2015",
+        "country_code": "RO",
+        "county": "Prahova",
+        "city": "Ploiești",
+        "street": "Str. Gheorghe Doja nr. 10, bl. 3, ap. 12",
+        "postal_code": "100066",
+        "email": "contabilitate@example.com",
+        "phone": "0722000111",
+        "save_to_address_book": true
+    },
+    "lines": [
+        {"code": "AB-12", "name": "Abonament Pro - 12 luni", "unit_code": "H87", "quantity": "1", "unit_price": "1188.00"},
+        {"code": "SRV-CUST", "name": "Serviciu personalizat: import contracte", "description": "Import din fișierele existente", "unit_code": "HUR", "quantity": "2.5", "unit_price": "150.00"}
+    ],
+    "notes": "Plata în contul RO49AAAA1B31007593840000.",
+    "external_user_id": "4821",
+    "external_reference": "1907",
+    "expected_total": "1563.00"
+}

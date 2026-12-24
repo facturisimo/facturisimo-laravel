@@ -1,0 +1,29 @@
+{
+    "data": {
+        "id": "0193f2a0-5c1e-7b3d-8a42-000000000020",
+        "supplier": {
+            "name": "Tipografia Nord SRL",
+            "tax_id": "14399840",
+            "city": "Cluj-Napoca"
+        },
+        "number": "TN 2026/0187",
+        "type_code": "380",
+        "issue_date": "2026-11-28",
+        "due_date": "2026-12-28",
+        "currency": "RON",
+        "payable_amount": "1190.00",
+        "read_status": "read",
+        "possible_duplicate": false,
+        "spv_registered_at": "2026-11-28T14:05:00+02:00",
+        "received_at": "2026-11-29T06:30:12+02:00",
+        "anaf_download_id": "3512345678",
+        "anaf_upload_index": "5512345678",
+        "first_exported_at": null,
+        "links": {
+            "self": "https://www.facturisimo.ro/api/v1/supplier-invoices/0193f2a0-5c1e-7b3d-8a42-000000000020",
+            "pdf": "https://www.facturisimo.ro/api/v1/supplier-invoices/0193f2a0-5c1e-7b3d-8a42-000000000020/pdf",
+            "xml": "https://www.facturisimo.ro/api/v1/supplier-invoices/0193f2a0-5c1e-7b3d-8a42-000000000020/xml",
+            "zip": "https://www.facturisimo.ro/api/v1/supplier-invoices/0193f2a0-5c1e-7b3d-8a42-000000000020/zip"
+        }
+    }
+}

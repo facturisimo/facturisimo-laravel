@@ -1,0 +1,21 @@
+{
+    "issue_date": "2026-12-04",
+    "due_date": "2026-12-18",
+    "currency": "RON",
+    "customer": {
+        "type": "person",
+        "name": "Erika Mustermann",
+        "country_code": "DE",
+        "city": "Berlin",
+        "street": "Musterstraße 12",
+        "postal_code": "10117",
+        "email": "erika@example.com"
+    },
+    "lines": [
+        {"name": "Atelier de ceramică, București", "unit_code": "H87", "quantity": "1", "unit_price": "250.00"}
+    ],
+    "efactura_required": true,
+    "external_user_id": "5310",
+    "external_reference": "1934",
+    "expected_total": "250.00"
+}

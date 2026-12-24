@@ -1,0 +1,21 @@
+{
+    "issue_date": "2026-12-04",
+    "due_date": "2027-01-03",
+    "currency": "EUR",
+    "exchange_rate": "4.9750",
+    "customer": {
+        "type": "company",
+        "name": "Nordlicht Software GmbH",
+        "vat_number": "DE123456789",
+        "country_code": "DE",
+        "city": "Berlin",
+        "street": "Friedrichstraße 123",
+        "postal_code": "10117",
+        "email": "billing@nordlicht.example"
+    },
+    "lines": [
+        {"name": "Consultanță implementare", "unit_code": "HUR", "quantity": "10", "unit_price": "80.00"}
+    ],
+    "external_reference": "PO-2026-118",
+    "expected_total": "800.00"
+}

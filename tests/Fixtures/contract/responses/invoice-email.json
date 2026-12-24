@@ -1,0 +1,15 @@
+{
+    "data": {
+        "id": "0193f2a0-5c1e-7b3d-8a42-000000000011",
+        "invoice_id": "0193f2a0-5c1e-7b3d-8a42-000000000012",
+        "to": [
+            "contabilitate@example.com"
+        ],
+        "cc": [
+            "office@example.com"
+        ],
+        "locale": "ro",
+        "status": "queued",
+        "created_at": "2026-12-04T10:15:00+02:00"
+    }
+}
