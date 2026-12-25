@@ -34,7 +34,7 @@ deci următoarea încercare îi rulează din nou).
 3. Un webhook nou = clasă în `src/Events/` + caz în `WebhookEvents` + rând în `WebhookTest::types()` și în tabelul din README. Un câmp nou în
    `data`-ul unui webhook = proprietate nouă, la final, în clasa lui.
 4. Endpoint-urile și câmpurile noi ajung aici prin `facturisimo-php`: verifici doar exemplele din README.
-5. Dacă versiunea nouă a lui `facturisimo-php` iese din `^0.1`, schimbi constrângerea din `composer.json`.
+5. Dacă versiunea nouă a lui `facturisimo-php` iese din `^0.2`, schimbi constrângerea din `composer.json`.
 6. Spune în raport ce fel de versiune cere schimbarea (patch / minor / major; în `0.x`, o schimbare incompatibilă = minor).
 
 ## Comenzi

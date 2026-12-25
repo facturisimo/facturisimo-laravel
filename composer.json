@@ -10,7 +10,7 @@
     },
     "require": {
         "php": "^8.3",
-        "facturisimo/facturisimo-php": "^0.1",
+        "facturisimo/facturisimo-php": "^0.2",
         "guzzlehttp/guzzle": "^7.8.2 || ^8.0",
         "laravel/framework": "^13.0",
         "psr/http-client": "^1.0",

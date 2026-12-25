@@ -37,7 +37,7 @@ final class ClientTest extends TestCase
     {
         Http::fake([
             '*/pdf*' => Http::response('%PDF-1.7', 200, ['Content-Disposition' => 'attachment; filename="Factura ACO-0001.pdf"']),
-            '*/invoices?*' => Http::response(['data' => [self::example('invoice')['data']], 'meta' => ['current_page' => 1, 'last_page' => 1, 'per_page' => 100, 'total' => 1]]),
+            '*/invoices?*' => Http::response(['data' => self::example('invoices-basic')['data'], 'meta' => ['path' => null, 'per_page' => 500, 'next_cursor' => null, 'prev_cursor' => null]]),
         ]);
 
         self::assertCount(1, iterator_to_array($this->client()->invoices->all(['external_user_id' => '4821'])));

@@ -30,6 +30,10 @@ primește o factură nouă de la un furnizor. Astfel nu mai e nevoie să interog
 | `supplier_invoice.received` | Firma a primit în SPV o factură nouă de la un furnizor și Facturisimo a descărcat-o (o factură al cărei XML nu a putut fi citit se anunță abia când devine citibilă). Pleacă la **fiecare** client API al firmei abonat la eveniment care are cel puțin un token valabil cu `supplier_invoices:read`. | `supplier_invoice` (același format ca `GET /supplier-invoices/{id}`); fără `invoice` |
 | `webhook.test` | La cerere, din pagina clientului API | `api_client` (`id`, `name`); fără `invoice` |
 
+Facturile storno ale facturilor tale trimit și ele evenimente (de exemplu `invoice.efactura_status_changed`), chiar dacă
+stornarea a fost făcută din interfața Facturisimo: `data.invoice` are atunci `type: "storno"` și un `id` pe care aplicația
+ta poate să nu-l cunoască încă; `original_invoice_id` e factura inițială.
+
 `invoice.updated` **nu** se trimite pentru modificările făcute chiar de clientul tău
 API (ecoul propriei cereri): doar pentru cele făcute din interfața Facturisimo (sau de alt client API al firmei).
 Celelalte evenimente se trimit indiferent cine a făcut schimbarea.
